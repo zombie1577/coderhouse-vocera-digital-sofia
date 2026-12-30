@@ -12,7 +12,7 @@ Coderhouse · Creación de contenido con AI · Módulo 4 · Ejercicio práctico 
   <a href="assets/sofia.png"><img src="assets/sofia.png" width="244" alt="Sofía mira a cámara en una terraza, con la jarra de jamaica y los vasos amarillos al fondo."></a>
 </p>
 
-¿Qué haces cuando llegan más invitados de los que esperabas? Elegí que Sofía nos recibiera con un lugar ya reservado. Ese gesto explica lo que tienen en común una comida familiar, un salón de eventos y un negocio de renta. En los tres casos, alguien quiere que todos puedan sentarse. Plega.Movel fabrica y vende sillas, mesas y tablones para esas reuniones.
+¿Qué haces cuando llegan más invitados de los que esperabas? Elegí que Sofía nos recibiera con un lugar ya reservado. Ese gesto explica lo que tienen en común una comida familiar, un salón de eventos y un negocio de renta. En los tres casos, alguien quiere que todos puedan sentarse. Plega.Movel ayuda a elegir las sillas, mesas y tablones para que nadie se quede sin lugar.
 
 ## Archivos del ejercicio
 
